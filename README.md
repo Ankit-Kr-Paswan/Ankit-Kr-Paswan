@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Ankit Kumar Paswan" width="100%" />
+  <img src="./assets/Untitled Design (12).png" alt="Ankit Kumar Paswan" width="100%" />
   <h3>Final Year B.Tech CSE (AI & ML) • Full-Stack & Machine Learning Developer</h3>
 </div>
 
@@ -51,7 +51,7 @@
 ---
 
 <div align="center">
-  <img src="./warrior.gif" width="500" alt="God of War inspired warrior" />
+  <img src="./assets/Gemini_Generated_Gif_6f5e3a3f79f0c621.gif" width="500" alt="God of War inspired warrior" />
 
   <br />
   <br />
