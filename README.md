@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/Gemini_Generated_Image_99588e88ab6d046d.png" alt="Ankit Kumar Paswan" width="100%" />
+  <img src="./assets/Untitled Design (13).png" alt="Ankit Kumar Paswan" width="100%" />
   <h3>Final Year B.Tech CSE (AI & ML) • Full-Stack & Machine Learning Developer</h3>
 </div>
 
